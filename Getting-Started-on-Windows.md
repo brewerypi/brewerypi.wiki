@@ -12,3 +12,22 @@ Choose "Custom".
 
 Add "MySQL Server 5.7.20 - X64" and "MySQL Workbench 6.3.9 - X64" from "Available Products" to "Products/Features To Be Installed:".
 
+Click "Next" and then "Execute".
+
+Use the default settings for "Type and Networking".
+
+For "Accounts and Roles" set the root password to "MySQL" and add a user account with "Username" of "pi" and "Password" of "brewery".
+
+Use the default settings for "Windows Service".
+
+Use the default settings for "Plugins and Extensions".
+
+Finally, press "Execute".
+
+## 3. Configure MySQL Database Permissions
+
+Open MySQL Workbench.
+
+Select "Users and Privileges", then "pi" under "User Accounts", then the "Schema Privileges" tab and finally the "Add Entry..." button.
+
+Click on the "Selected schema:" radio button and make sure "brewerypi" is selected.
