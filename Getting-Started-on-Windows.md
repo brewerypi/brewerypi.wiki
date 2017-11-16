@@ -6,7 +6,9 @@ Find the “Visual C++ Redistributable Packages for Visual Studio 2013” from [
 
 ## 2. Install MySQL Server & MySQL Workbench
 
-Download and run the MySQL installer from [here](https://dev.mysql.com/downloads/windows/installer/5.7.html). Choose "Custom".
+Download and run the MySQL installer from [here](https://dev.mysql.com/downloads/windows/installer/5.7.html). 
 
+Choose "Custom".
 
+Add "MySQL Server 5.7.20 - X64" and "MySQL Workbench 6.3.9 - X64" from "Available Products" to "Products/Features To Be Installed:".
 
