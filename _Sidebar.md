@@ -1,1 +1,1 @@
-Getting Started on Windows
+[Getting Started on Windows](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-on-Windows)
