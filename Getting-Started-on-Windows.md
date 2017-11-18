@@ -46,7 +46,28 @@ Click "OK" twice.
 
 Download and install Visual Studio Code [here](https://code.visualstudio.com/download) using the defaults.
 
-## 4. Configure MySQL Database Permissions
+## 4. Install Python
+
+Download the installer for Python 3.6.3 for x86-64 [here](https://www.python.org/ftp/python/3.6.3/python-3.6.3-amd64-webinstall.exe).
+
+At the setup screen check "Add Python 3.6 to PATH" and then select "Install Now".
+
+## 4.1 Verify Installation
+
+Restart or launch Visual Studio Code and confirm that you can start Python by typing "python" in the integrated terminal (View → Integrated Terminal). Type "quit()" to exit Python.
+
+## 5. Install Virtualenv
+
+Open a terminal in Visual Studio Code and enter the following commands:
+
+PS C:\Users\username>pip install --upgrade pip setuptools
+PS C:\Users\username>pip install virtualenv
+
+## 6. Install Git
+
+Download and install Git from [here](https://github.com/git-for-windows/git/releases/download/v2.15.0.windows.1/Git-2.15.0-64-bit.exe) using the defaults for installation.
+
+## 7. Configure MySQL Database Permissions
 
 Open MySQL Workbench.
 
