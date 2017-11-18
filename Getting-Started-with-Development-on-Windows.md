@@ -108,8 +108,6 @@ PS C:\Users\username\Documents\brewerypi>pip install -r requirements.txt
 
 # 8. Start Brewery Pi
 
-Enter the following commands from a "Windows PowerShell":
-
 PS C:\Users\username>cd Documents\brewerypi
 
 PS C:\Users\username\Documents\brewerypi>python manage.py runserver
