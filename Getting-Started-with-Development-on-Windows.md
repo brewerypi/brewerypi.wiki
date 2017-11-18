@@ -1,6 +1,6 @@
 # Getting Started on Windows
 
-These instructions will get you a Brewery Pi development environment on Windows.
+These instructions will get you a Brewery Pi development environment on a computer running Windows 10 64-bit.
 
 ## 1. Install Prerequisite for MySQL
 
