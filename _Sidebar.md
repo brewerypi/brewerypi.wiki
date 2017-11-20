@@ -1,1 +1,0 @@
-[Getting Started with Development on Windows](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-with-Development-on-Windows)
