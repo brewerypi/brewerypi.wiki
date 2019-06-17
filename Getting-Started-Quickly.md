@@ -19,3 +19,13 @@ From the menu, navigate to Configuration->Brewery Modeling. Click the edit butto
 ### Renaming your Site
 
 After renaming your enterprise, click the select button ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) for it to drill down. Click the edit button ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/edit30x26.png) for "My Site". Change the "Name" and "Abbreviation" entries appropriately for your site. For example, at Deschutes Brewery, our main production site is called "Brew 2", so we'll use "Brew 2" and "B2" for the name and abbreviation, respectively. Click the save button ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/save30x26.png).
+
+## Brand Management
+
+### Add a New Brand
+
+To add a new brand navigate to Configuration->Lookups. Click the select button ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) for a list of brands. Then click the add button ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/add30x26.png). Enter the name of the brand, for example, Black Butte and click the save button ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/save30x26.png).
+
+### Delete a Brand
+
+To delete an existing brand navigate to Configuration->Lookups. Click the select button ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) for a list of brands. Then click the delete button ![Delete](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/delete30x26.png) next to the brand you want to delete.
