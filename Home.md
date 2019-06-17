@@ -1,3 +1,3 @@
 # Welcome to the Brewery Pi Wiki!
 
-More information can be found at [www.brewerypi.com](http://www.brewerypi.com).
+[Getting Started Quickly](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly)
