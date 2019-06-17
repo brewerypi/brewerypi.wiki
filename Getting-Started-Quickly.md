@@ -8,7 +8,7 @@ Point your browser to your Brewery Pi IP address. Click on "Log in" or the log i
 
 ### Renaming your Enterprise
 
-From the menu, navigate to Configuration->Brewery Modeling. Click the edit button ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/edit.png) for "My Company". Change the "Name" and "Abbreviation" entries appropriately for your brewery. For example, "Deschutes Brewery" and "DB" respectively. Click the save button ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/save.png).
+From the menu, navigate to Configuration->Brewery Modeling. Click the edit button ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/edit.png) for "My Company". Change the "Name" and "Abbreviation" entries appropriately for your brewery. For example, "Deschutes Brewery" and "DB" respectively. Click the save button ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/save20x17.png).
 
 ### Renaming your Site
 
