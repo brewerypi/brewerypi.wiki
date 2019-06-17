@@ -1,5 +1,7 @@
 # Getting Started Quickly
 
+This tutorial assumes that you have your Brewery Pi on your network and that you can access it.
+
 ## Logging In
 
 Point your browser to your Brewery Pi IP address. Click on "Log in" or the log in button ![Log In](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/login30x26.png). The default username and password is "pi" and "brewery", respectively.
