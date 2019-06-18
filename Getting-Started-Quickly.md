@@ -30,9 +30,9 @@ To add a new brand navigate to Configuration->Lookups. Click the select button !
 
 To delete an existing brand navigate to Configuration->Lookups. Click the select button ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) for a list of brands. Then click the delete button ![Delete](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/delete30x26.png) next to the brand you want to delete.
 
-###Event Frames
+### Event Frames
 
-##Starting a Fermentation
+## Starting a Fermentation
 
 To start a fermentation event frame navigate to Event Frames->Event Frames. Click the select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the FV row. Then click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the Fermentation row. Click the add button ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/add30x26.png) to start a new fermentation. Select the appropriate FV element from the dropdown, and don't forget to name your event frame with your breweries naming convention.
 
