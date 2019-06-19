@@ -1,1 +1,2 @@
 [Getting Started Quickly](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly)
+* [Logging In](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly#logging-in)
