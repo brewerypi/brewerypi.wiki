@@ -1,6 +1,6 @@
 # Getting Started Quickly
 
-This tutorial assumes that you have your Brewery Pi on your network and that you can access it.
+This tutorial assumes that you have your Brewery Pi on your network and that you can access it by pointing a web browser at it's IP address. It also assumes that you are starting with fresh copy of Brewery Pi that has not yet been modified, otherwise the [Load the Getting Started Template](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly/_edit#load-the-getting-started-template) section below could fail.
 
 ## Logging In
 
@@ -8,31 +8,31 @@ Point your browser to your Brewery Pi IP address. Click on "Log in" or the log i
 
 ## Load the Getting Started Template
 
-To be completed.
+Download the [Getting Started Template](https://raw.githubusercontent.com/DeschutesBrewery/brewerypi/documentation/docs/templates/gettingStartedQuickly.sql) to your computer. The filename will be "gettingStartedQuickly.sql". From the menu, navigate to Raspberry Pi->Restore Database. Choose the Getting Started Template (gettingStartedQuickly.sql) that you just downloaded and click import ![Import](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/import30x26.png). If all goes well, you should receive a message stating "Database successfully restored.". At this point you'll have the Getting Started Quickly brewery configuration loaded on your Brewery Pi system and can continue with this tutorial.
 
 ## Configuring your Brewery
 
 ### Renaming your Enterprise
 
-From the menu, navigate to Configuration->Brewery Modeling. Click the edit button ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/edit30x26.png) for "My Company". Change the "Name" and "Abbreviation" entries appropriately for your brewery. For example, "Deschutes Brewery" and "DB" respectively. Click the save button ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/save30x26.png).
+From the menu, navigate to Configuration->Brewery Modeling. Click edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/edit30x26.png) on the My Company row. Change the Name and Abbreviation entries appropriately for your brewery. For example, "Deschutes Brewery" and "DB" respectively. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/save30x26.png).
 
 ### Renaming your Site
 
-After renaming your enterprise, click the select button ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) for it to drill down. Click the edit button ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/edit30x26.png) for "My Site". Change the "Name" and "Abbreviation" entries appropriately for your site. For example, at Deschutes Brewery, our main production site is called "Brew 2", so we'll use "Brew 2" and "B2" for the name and abbreviation, respectively. Click the save button ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/save30x26.png).
+After renaming your enterprise, click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on it to drill down. Click edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/edit30x26.png) on the My Site row. Change the Name and Abbreviation entries appropriately for your site. For example, at Deschutes Brewery, the main production site is called "Brew 2", so we'll use "Brew 2" and "B2" for the name and abbreviation, respectively. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/save30x26.png).
 
 ## Brand Management
 
 ### Add a New Brand
 
-To add a new brand navigate to Configuration->Lookups. Click the select button ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) for a list of brands. Then click the add button ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/add30x26.png). Enter the name of the brand, for example, Black Butte and click the save button ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/save30x26.png).
+To add a new brand navigate to Configuration->Lookups. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the Brands row. Then click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/add30x26.png). Enter the Name of the brand, for example, Black Butte and click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/save30x26.png).
 
 ### Delete a Brand
 
-To delete an existing brand navigate to Configuration->Lookups. Click the select button ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) for a list of brands. Then click the delete button ![Delete](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/delete30x26.png) next to the brand you want to delete.
+To delete an existing brand navigate to Configuration->Lookups. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the Brands row. Then click delete ![Delete](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/delete30x26.png) on the brand row you want to delete.
 
 ## Event Frames
 
 ### Starting a Fermentation
 
-To start a fermentation event frame navigate to Event Frames->Event Frames. Click the select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the FV row. Then click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the Fermentation row. Click the add button ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/add30x26.png) to start a new fermentation. Select the appropriate FV element from the dropdown, and don't forget to name the event frame with your breweries convention.
+To start a fermentation event frame navigate to Event Frames->Event Frames. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the FV row. Then click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the Fermentation row. Click the add button ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/add30x26.png) to start a new fermentation. Select the appropriate FV element from the dropdown, and don't forget to name the event frame with your breweries convention.
 
