@@ -51,7 +51,7 @@ If all goes well, you should receive a message stating "Database successfully re
 
 ### What is an Element, you ask?
 
-For the sake of this tutorial, you really just need to understand that elements are needed for [event frames](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly#event-frames). What the f does that mean!? More to come on this subject, for now, just know that elements represent fermentors (FVs) and brite beer 
+For the sake of this tutorial, you really just need to understand that elements are needed for [event frames](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly#event-frames-fermentations-and-brite-beer-storage). What the f does that mean!? More to come on this subject, for now, just know that elements represent fermentors (FVs) and brite beer 
 tanks (BBTs) at your brewery.
 
 ### Lets take a look at the FVs and BBTs at your Brewery
