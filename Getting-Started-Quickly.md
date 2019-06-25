@@ -156,4 +156,4 @@ No worries!
 4. Under Event Frames Attribute Templates click the add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/add30x26.png).
 5. Fill in pH for the Name and select pH for the Unit.
 6. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png) to add then new event frame template attribute.
-7. [Enter Fermentation Data](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly/_edit#enter-fermentation-data) and you'll see a field for entering pH data.
+7. [Enter Fermentation Data](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly#enter-fermentation-data) and you'll see a field for entering pH data.
