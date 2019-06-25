@@ -30,7 +30,15 @@ To delete an existing brand navigate to Configuration->Lookups. Click select ![S
 
 ## Event Frames
 
-### Starting a Fermentation
+###What is an Event Frame
+
+In it's most simple form an event frame is a start timestamp and end timestamp directly related to an event, process, or batch. Individual event frames will need an event frame template that has a specific name, and is tailored to a process such as a fermentation, beer storage, or brew batch. Each event frame template can have multiple attributes, which allows timestamped values for the respective attribute to be entered. Using event frames will give batch like context to your time series data so it will be much easier to look up and analyze later.
+
+### Starting a Fermentation Event Frame
 
 To start a fermentation event frame navigate to Event Frames->Event Frames. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the FV row. Then click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the Fermentation row. Click the add button ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/add30x26.png) to start a new fermentation. Select the appropriate FV element from the dropdown, and don't forget to name the event frame with your breweries convention.
+
+### Add an Attribute to the Fermenting Vessel
+
+Navigate to Event Frames->Event Frames. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the FV row. Then click configure 
 
