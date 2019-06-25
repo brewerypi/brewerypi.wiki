@@ -40,5 +40,5 @@ To start a fermentation event frame navigate to Event Frames->Event Frames. Clic
 
 ### Add an Attribute to the Fermenting Vessel
 
-Navigate to Event Frames->Event Frames. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the FV row. Then click configure 
+Navigate to Event Frames->Event Frames. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the FV row. Then click configure ![Configure](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/configure30x26.png)
 
