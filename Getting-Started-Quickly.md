@@ -1,4 +1,4 @@
-This tutorial assumes that you have your Brewery Pi on your network and that you can access it by pointing a web browser at it's IP address. It also assumes that you are starting with fresh copy of Brewery Pi that has not yet been modified, otherwise the [Load the Getting Started Template](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly/_edit#load-the-getting-started-template) section below could fail.
+This tutorial assumes that you have your Brewery Pi on your network at IP address and that you can access it by pointing a web browser at it's IP address. It also assumes that you are starting with fresh copy of Brewery Pi that has not yet been modified, otherwise the [Load the Getting Started Template](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly/_edit#load-the-getting-started-template) section below could fail.
 
 ## Logging In
 
@@ -28,7 +28,7 @@ To add a new brand navigate to Configuration->Lookups. Click select ![Select](ht
 
 To delete an existing brand navigate to Configuration->Lookups. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the Brands row. Then click delete ![Delete](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/delete30x26.png) on the brand row you want to delete.
 
-## Elements
+## Elements (FVs and BBTs)
 
 ### What is an Element, you ask?
 
@@ -67,15 +67,17 @@ To delete a FV, navigate to Elements->Elements. Click select ![Select](https://g
 
 To delete a BBT, navigate to Elements->Elements. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the BBT row. Click delete ![Delete](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/delete30x26.png) on the BBT you want to delete.
 
-## Event Frames
+## Event Frames (Fermentations and Brite Beer Storage)
 
 ### What is an Event Frame, you ask?
 
-In it's most simple form, an event frame is a start timestamp and end timestamp directly related to an event, process, or batch. Individual event frames will need an event frame template that has a specific name, and is tailored to a process such as a fermentation, beer storage, or a brew. Each event frame template can have multiple attribute templates, which allows timestamped values for the respective attribute to be entered for each active event frame. Using event frames will give batch like context to your time series data making it much easier to look up and analyze later.
+For the sake of this tutorial, you really just need to understand that event frames represent fermentations taking place in FVs and bright beer storage taking place in BBTs.
 
-### Starting a Fermentation Event Frame
+### Starting a new Fermentation
 
-To start a fermentation event frame navigate to Event Frames->Event Frames. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the FV row. Then click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the Fermentation row. Click the add button ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/add30x26.png) to start a new fermentation. Select the appropriate FV element from the dropdown. Click the save button ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png) to start the event frame.
+To start a  new fermentation:
+
+1. Navigate to Event Frames->Event Frames. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the FV row. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the Fermentation row. Click the add button ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/add30x26.png) to start a new fermentation. Select the appropriate FV element from the dropdown. Click the save button ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png) to start the event frame.
 
 ### Add an Attribute to the Fermention Template
 
