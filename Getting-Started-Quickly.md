@@ -30,9 +30,9 @@ To delete an existing brand navigate to Configuration->Lookups. Click select ![S
 
 ## Event Frames
 
-###What is an Event Frame
+### What is an Event Frame?
 
-In it's most simple form an event frame is a start timestamp and end timestamp directly related to an event, process, or batch. Individual event frames will need an event frame template that has a specific name, and is tailored to a process such as a fermentation, beer storage, or brew batch. Each event frame template can have multiple attributes, which allows timestamped values for the respective attribute to be entered. Using event frames will give batch like context to your time series data so it will be much easier to look up and analyze later.
+In it's most simple form an event frame is a start timestamp and end timestamp directly related to an event, process, or batch. Individual event frames will need an event frame template that has a specific name, and is tailored to a process such as a fermentation, beer storage, or brew batch. Each event frame template can have multiple attribute templates, which allows timestamped values for the respective attribute to be entered for each active event frame. Using event frames will give batch like context to your time series data so it will be much easier to look up and analyze later.
 
 ### Starting a Fermentation Event Frame
 
