@@ -16,7 +16,7 @@ Navigate to Configuration->Brewery Modeling. Click edit ![Edit](https://github.c
 
 ### Renaming your Site
 
-After renaming your enterprise, click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on it to drill down. Click edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/edit30x26.png) on the My Site row. Change the Name and Abbreviation entries appropriately for your site. For example, at Deschutes Brewery, the main production site is called "Brew 2", so we'll use "Brew 2" and "B2" for the name and abbreviation, respectively. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/save30x26.png).
+After renaming your enterprise, click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on it to drill down. Click edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/edit30x26.png) on the My Site row. Change the Name and Abbreviation entries appropriately for your site. For example, at Deschutes Brewery, the main production site is called "Brew 2", so in this case, we'd use "Brew 2" and "B2" for the name and abbreviation, respectively. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/save30x26.png).
 
 ## Brand Management
 
