@@ -45,7 +45,11 @@ Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/docume
 
 ### Dude, that's not what we call our FVs and/or BBTs!?
 
-No worries! We already covered how to edit/rename things above by clicking edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/edit30x26.png) for the row you want to change. Rename the FVs and/or BBTs to adhere your brewery conventions.
+No worries!
+
+To edit a FV, navigate to Elements->Elements. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the FV row. Click edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/edit30x26.png) on the FV you want to rename. Change the Name so that it adheres to your brewery conventions.
+
+To edit a BBT, navigate to Elements->Elements. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the BBT row. Click edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/edit30x26.png) on the BBT you want to rename. Change the Name so that it adheres to your brewery conventions.
 
 ### Dude, we have so many more FVs and/or BBTs!?
 
@@ -57,7 +61,7 @@ To add a new BBT, navigate to Elements->Elements. Click select ![Select](https:/
 
 ### Dude, we only have one FV and one BBT!?
 
-No worries.
+No worries!
 
 To delete a FV, navigate to Elements->Elements. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the FV row. Click delete ![Delete](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/delete30x26.png) on the FV you want to delete.
 
