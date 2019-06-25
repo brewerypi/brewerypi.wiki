@@ -93,17 +93,19 @@ No worries!
 
 To add a new FV:
 
-1. Navigate to Elements->Elements. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the FV row.
-2. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/add30x26.png).
-3. Enter a Name for the FV and leave the Manage Tags checkbox checked.
-4. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png) to create the new FV.
+1. Navigate to Elements->Elements.
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the FV row.
+3. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/add30x26.png).
+4. Enter a Name for the FV and leave the Manage Tags checkbox checked.
+5. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png) to create the new FV.
 
 To add a new BBT:
 
 1. Navigate to Elements->Elements.
 2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the BBT row.
-3. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/add30x26.png). 4. Enter a Name for the BBT and leave the Manage Tags checkbox checked.
-4. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png) to create the new BBT.
+3. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/add30x26.png).
+4. Enter a Name for the BBT and leave the Manage Tags checkbox checked.
+5. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png) to create the new BBT.
 
 ### Dude, we only have one FV and one BBT!?
 
