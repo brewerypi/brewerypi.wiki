@@ -1,4 +1,4 @@
-This tutorial assumes that you have your Brewery Pi on your network and that you can access it by pointing a web browser at it's IP address. It also assumes that you are starting with fresh copy of Brewery Pi that has not yet been modified, otherwise the [Load the Getting Started Template](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly/_edit#load-the-getting-started-template) section below could fail.
+This tutorial assumes that you have your Brewery Pi on your network at IP address 69.69.69.69 and that you can access it by pointing a web browser at it's IP address. It also assumes that you are starting with fresh copy of Brewery Pi that has not yet been modified, otherwise the [Load the Getting Started Template](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly/_edit#load-the-getting-started-template) section below could fail.
 
 ## Logging In
 
