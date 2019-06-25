@@ -40,5 +40,8 @@ To start a fermentation event frame navigate to Event Frames->Event Frames. Clic
 
 ### Add an Attribute to the Fermenting Vessel
 
-Navigate to Event Frames->Event Frames. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the FV row. Then click configure ![Configure](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/configure30x26.png)
+Navigate to Event Frames->Event Frames. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the FV row. Then click configure ![Configure](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/configure30x26.png) on the Fermentation row. Under Event Frame Attribute Templates click the add button ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/add30x26.png). Fill in the fields for the attribute you would like to record.
 
+### Enter Data for the Fermenting Vessel
+
+From any screen navigate to Event Frames->Event Frames. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the FV row. Then click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the Fermentation row. Next click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the row with the Fermentation event frame you started earlier. Enter 69 in the value field for the Temperature attribute, then click the value field for Plato. Notice that the current timestamp is automatically entered for the temperature value. Enter 6.9 in the Plato field and click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/save30x26.png).
