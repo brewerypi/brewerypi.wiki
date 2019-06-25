@@ -37,7 +37,7 @@ tanks (BBTs) at your brewery for this tutorial.
 
 ### Lets take a look at your Breweries FVs and BBTs
 
-Navigate to Elements->Elements. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the FV row. You'll see the three (3) FVs for your brewery: FV01, FV02 and FV03. Now, using the breadcrumb navigation above the Elements header, click on your site. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the BBT row. You'll seethe two (2) BBTs for your brewery: BBT01 and BBT02.
+Navigate to Elements->Elements. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the FV row. You'll see the three (3) FVs for your brewery: FV01, FV02 and FV03. Now, using the breadcrumb navigation above the Elements header, click on your site. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/select30x26.png) on the BBT row. You'll see the two (2) BBTs for your brewery: BBT01 and BBT02.
 
 ### Dude, that's not what we call our FVs and/or BBTs!?
 
