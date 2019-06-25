@@ -35,7 +35,7 @@ To delete an existing brand navigate to Configuration->Lookups. Click select ![S
 For the sake of this tutorial, you really just need to understand that elements are needed for [event frames](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly#event-frames). What the f does that mean!? More to come on this subject, for now, just know that elements represent fermentors (FVs) and brite beer 
 tanks (BBTs) at your brewery for this tutorial.
 
-### Lets take a look the FVs and BBTs at your Brewery
+### Lets take a look at the FVs and BBTs at your Brewery
 
 Navigate to Elements->Elements. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the FV row. You'll see the three (3) FVs for your brewery: FV01, FV02 and FV03. Now, using the breadcrumb navigation above the Elements header, click on your site.
 
