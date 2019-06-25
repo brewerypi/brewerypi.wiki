@@ -6,7 +6,7 @@ Point your browser to your Brewery Pi IP address. Click on "Log in" or the log i
 
 ## Load the Getting Started Template
 
-Download the [Getting Started Template](https://raw.githubusercontent.com/DeschutesBrewery/brewerypi/documentation/docs/templates/gettingStartedQuickly.sql) to your computer. The filename will be "gettingStartedQuickly.sql". From the menu, navigate to Raspberry Pi->Restore Database. Choose the Getting Started Template (gettingStartedQuickly.sql) that you just downloaded and click import ![Import](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/import30x26.png). If all goes well, you should receive a message stating "Database successfully restored.". At this point you'll have the Getting Started Quickly brewery configuration loaded on your Brewery Pi system and can continue with this tutorial.
+Download the [Getting Started Template](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/templates/gettingStartedQuickly.sql) to your computer. The filename will be "gettingStartedQuickly.sql". From the menu, navigate to Raspberry Pi->Restore Database. Choose the Getting Started Template (gettingStartedQuickly.sql) that you just downloaded and click import ![Import](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/import30x26.png). If all goes well, you should receive a message stating "Database successfully restored.". At this point you'll have the Getting Started Quickly brewery configuration loaded on your Brewery Pi system and can continue with this tutorial.
 
 ## Configuring your Brewery
 
