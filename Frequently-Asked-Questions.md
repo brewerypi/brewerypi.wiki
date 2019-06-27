@@ -38,7 +38,7 @@ You'll need to be able to install Brewery Pi on your Micro SD card. You, or some
 
 <details><summary>More info</summary>
 
-Brewery Pi uses encryption via what is known as a self signed certificate that saves us all money. The problem is just about all browsers don't like this and will give you scary warning like "Attackers _might_ be trying to steal your information..." or "This _might_ mean that someone's trying to fool you or steal any info...". Rest assured, you're safe. Below these scary messages you'll see an option to proceed to Brewery Pi. Here is an example using Google Chrome:
+Brewery Pi uses encryption via what is known as a self signed certificate that saves us all money. The problem is just about all browsers don't like this and will give you scary warning like "Attackers _might_ be trying to steal your information..." or "This _might_ mean that someone's trying to fool you or steal any info...". Rest assured, this isn't the case with Brewery Pi. Below these scary messages you'll see an option to proceed to Brewery Pi. Here is an example using Google Chrome:
 
 ![Your connection is not private](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/Getting-Started-Quickly/yourConnectionIsNotPrivate.png)
 
