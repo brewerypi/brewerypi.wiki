@@ -26,7 +26,7 @@ You'll then see the Brewery Pi app.
 
 ## Logging In
 
-1. Point your browser to your Brewery Pi IP address.
+1. Point your browser to your Brewery Pi IP address. See [Your connection is not private, This site is not secure, etc. warnings](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly#your-connection-is-not-private-this-site-is-not-secure-etc-warnings) if presented with a terrifying warning message.
 2. Click log in ![Log In](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/login30x26.png).
 3. Use the default username and password which are "pi" and "brewery", respectively.
 4. Click log in ![Log In](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/login30x26.png).
