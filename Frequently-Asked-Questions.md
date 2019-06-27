@@ -2,7 +2,7 @@
 
 <details><summary>Answer</summary>
 
-While you can run Brewery Pi on your existing computer (desktop or laptop), we recommend investing in a Raspberry Pi to run Brewery Pi on. Estimated cost is approximately $60. You can find everything you need on Amazon and will even find packaged deals for a little more many than if you were to buy each part separately. Here's what you'll need:
+While you can run Brewery Pi on your existing computer (desktop or laptop), we recommend investing in a Raspberry Pi to run Brewery Pi on. Estimated cost is approximately $60. You can find everything you need on Amazon and will even find packaged deals for a little more many compared to if you were to buy each part separately. Here's what you'll need:
 
 ## Raspberry Pi 3 Model B or B+ ≈ $35
 
