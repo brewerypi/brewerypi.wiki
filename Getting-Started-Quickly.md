@@ -6,32 +6,14 @@ This tutorial assumes that:
 
 It also assumes that you are starting with fresh copy of Brewery Pi that has not yet been modified, otherwise the [Load the Getting Started Template](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly#load-the-getting-started-template) section below could fail.
 
-## Your connection is not private, This site is not secure, etc. warnings
+# Logging In
 
-Brewery Pi uses encryption via what is known as a self signed certificate that saves us all money. The problem is just about all browsers don't like this and will give you scary warning like "Attackers _might_ be trying to steal your information..." or "This _might_ mean that someone's trying to fool you or steal any info...". Rest assured, you're safe. Below these scary messages you'll see an option to proceed to Brewery Pi. Here is an example using Google Chrome:
-
-![Your connection is not private](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/Getting-Started-Quickly/yourConnectionIsNotPrivate.png)
-
-Click "Advanced"
-
-![Your connection is not private Advanced](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/Getting-Started-Quickly/yourConnectionIsNotPrivateAdvanced.png)
-
-Click "Proceed to..."
-
-![Your connection is not private Proceed](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/Getting-Started-Quickly/yourConnectionIsNotPrivateProceed.png)
-
-You'll then see the Brewery Pi app.
-
-![Brewery Pi Home](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/Getting-Started-Quickly/breweryPiHome.png)
-
-## Logging In
-
-1. Point your browser to your Brewery Pi IP address. See [Your connection is not private, This site is not secure, etc. warnings](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly#your-connection-is-not-private-this-site-is-not-secure-etc-warnings) if presented with a terrifying warning message.
+1. Point your browser to your Brewery Pi IP address. See [Your connection is not private, This site is not secure, etc. browser warnings when trying to access Brewery Pi](https://github.com/DeschutesBrewery/brewerypi/wiki/FAQ#your-connection-is-not-private-this-site-is-not-secure-etc-browser-warnings-when-trying-to-access-brewery-pi) if presented with a terrifying warning message.
 2. Click log in ![Log In](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/login30x26.png).
 3. Use the default username and password which are "pi" and "brewery", respectively.
 4. Click log in ![Log In](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/login30x26.png).
 
-## Load the Getting Started Template
+# Load the Getting Started Template
 
 1. Download (by right-clicking on and saving as) the [Getting Started Template](https://raw.githubusercontent.com/DeschutesBrewery/brewerypi/documentation/docs/templates/gettingStartedQuickly.sql) to your computer. The filename will be "gettingStartedQuickly.sql".
 2. Navigate to Raspberry Pi->Restore Database.
@@ -39,25 +21,25 @@ You'll then see the Brewery Pi app.
 
 If all goes well, you should receive a message stating "Database successfully restored.". At this point you'll have the Getting Started Quickly brewery configuration loaded on your Brewery Pi system and can continue with this tutorial.
 
-## Configuring your Brewery
+# Configuring your Brewery
 
-### Renaming your Enterprise
+## Renaming your Enterprise
 
 1. Navigate to Configuration->Brewery Modeling.
 2. Click edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/edit30x26.png) on the My Company row.
 3. Change the Name and Abbreviation entries appropriately for your brewery. For example, "Deschutes Brewery" and "DB" respectively.
 4. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png).
 
-### Renaming your Site
+## Renaming your Site
 
 1. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on your enterprise you just renamed above.
 2. Click edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/edit30x26.png) on the My Site row.
 3. Change the Name and Abbreviation entries appropriately for your site. For example, at Deschutes Brewery, the main production site is called "Brew 2", so in this case, we'd use "Brew 2" and "B2" for the name and abbreviation, respectively.
 4. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png).
 
-## Brand Management
+# Brand Management
 
-### Add a New Brand
+## Add a New Brand
 
 1. Navigate to Configuration->Lookups.
 2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the Brands row.
@@ -65,20 +47,20 @@ If all goes well, you should receive a message stating "Database successfully re
 4. Enter the Name of the brand, for example, Black Butte.
 5. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png).
 
-### Delete a Brand
+## Delete a Brand
 
 1. Navigate to Configuration->Lookups.
 2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the Brands row.
 3. Click delete ![Delete](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/delete30x26.png) on the brand row you want to delete.
 
-## Elements (FVs and BBTs)
+# Elements (FVs and BBTs)
 
-### What is an Element, you ask?
+## What is an Element, you ask?
 
 For the sake of this tutorial, you really just need to understand that elements are needed for [event frames](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly#event-frames-fermentations-and-brite-beer-storage). What the f does that mean!? More to come on this subject, for now, just know that elements represent fermentors (FVs) and brite beer 
 tanks (BBTs) at your brewery.
 
-### Lets take a look at the FVs and BBTs at your Brewery
+## Lets take a look at the FVs and BBTs at your Brewery
 
 1. Navigate to Elements->Elements.
 2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the FV row. 
@@ -93,7 +75,7 @@ You'll see the three (3) FVs for your brewery: FV01, FV02 and FV03.
 
 You'll see the two (2) BBTs for your brewery: BBT01 and BBT02.
 
-### Dude, that's not what we call our FVs and/or BBTs!?
+## Dude, that's not what we call our FVs and/or BBTs!?
 
 No worries!
 
@@ -111,7 +93,7 @@ To edit a BBT:
 3. Click edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/edit30x26.png) on the BBT you want to rename.
 4. Change the Name so that it adheres to your brewery conventions.
 
-### Dude, we have so many more FVs and/or BBTs!?
+## Dude, we have so many more FVs and/or BBTs!?
 
 No worries!
 
@@ -147,13 +129,13 @@ To delete a BBT:
 2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the BBT row.
 3. Click delete ![Delete](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/delete30x26.png) on the BBT you want to delete.
 
-## Event Frames (Fermentations and Brite Beer Storage)
+# Event Frames (Fermentations and Brite Beer Storage)
 
-### What is an Event Frame, you ask?
+## What is an Event Frame, you ask?
 
 For the sake of this tutorial, you really just need to understand that event frames represent fermentations taking place in FVs and bright beer storage taking place in BBTs.
 
-### Starting a new Fermentation
+## Starting a new Fermentation
 
 1. Navigate to Event Frames->Event Frames.
 2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the FV row.
@@ -162,7 +144,7 @@ For the sake of this tutorial, you really just need to understand that event fra
 5. Select the appropriate FV Element from the dropdown that the fermentation will take place in.
 6. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png) to start the fermentation.
 
-### Enter Fermentation Data
+## Enter Fermentation Data
 
 1. Navigate to Event Frames->Event Frames.
 2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the FV row.
@@ -172,7 +154,7 @@ For the sake of this tutorial, you really just need to understand that event fra
 6. Enter a value, like 12.5, for the Plato.
 7. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png).
 
-### Dude, we collect pH on Fermentations!?
+## Dude, we collect pH on Fermentations!?
 
 No worries!
 
