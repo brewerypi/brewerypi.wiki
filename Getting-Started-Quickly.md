@@ -1,6 +1,6 @@
 This tutorial assumes that:
 
-1. You have your Brewery Pi connected to your network.
+1. You have your Brewery Pi connected to your network. See [What do I need to run Brewery Pi?](https://github.com/DeschutesBrewery/brewerypi/wiki/Frequently-Asked-Questions#what-do-i-need-to-run-brewery-pi) for a list of hardware.
 2. You know the IP address of your Brewery Pi.
 3. You can access your Brewery Pi by pointing a web browser at it's IP address.
 
