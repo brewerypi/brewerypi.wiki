@@ -163,7 +163,7 @@ No worries!
 3. Click configure ![Configure](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/configure30x26.png) on the Fermentation row.
 4. Under Event Frames Attribute Templates click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png).
 5. Fill in pH for the Name and select pH for the Unit.
-6. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png) to add then new event frame template attribute.
+6. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png).
 7. [Enter Fermentation Data](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly#enter-fermentation-data) and you'll see a field for entering pH data.
 
 ## Ending a Fermentation
@@ -172,3 +172,56 @@ No worries!
 2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the FV row.
 3. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Fermentation row.
 4. Click stop ![Stop](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/stop30x26.png) on the row of the Fermentation you you want to end.
+
+## Starting a new Brite Beer Storage
+
+1. Navigate to Event Frames->Event Frames.
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the BBT row.
+3. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Brite Beer Storage row.
+4. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png) to start a new brite beer storage.
+5. Select the appropriate BBT Element from the dropdown that the brite beer storage will take place in.
+6. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png) to start the brite beer storage.
+
+## Enter Brite Beer Storage Data
+
+1. Navigate to Event Frames->Event Frames.
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the BBT row.
+3. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Brite Beer Storage row.
+4. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the row with the Brite Beer Storage you you want to enter data on.
+5. Enter a value, like 2.2, for the CO2.
+6. Enter a value, like 32 for example, for the Temperature.
+7. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png).
+
+## Dude, we collect sensory pass/fail on BBTs!?
+
+No worries!
+
+Let's add a Lookup for pass/fail.
+
+1. Navigate to Configuration->Lookups.
+2. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png) to add a new lookup.
+3. Enter "Pass/Fail" for the Name.
+4. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Pass/Fail row.
+5. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png) to add a new value for the Pass/Fail lookup.
+6. Enter "Pass" for the Name.
+7. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png).
+8. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png) to add a new value for the Pass/Fail lookup.
+9. Enter "Fail" for the Name.
+10. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png).
+
+Now let's add a field to record sensory pass/fail data.
+
+1. Navigate to Event Frames->Event Frames.
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the BBT row.
+3. Click configure ![Configure](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/configure30x26.png) on the Brite Beer Storage row.
+4. Under Event Frames Attribute Templates click add lookup ![Add Lookup](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/addLookup30x26.png).
+5. Fill in Sensory for the Name and select Pass/Fail for the Lookup.
+6. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png).
+7. [Enter Brite Beer Storage Data](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly#enter-brite-beer-storage-data) and you'll see a field for entering sensory pass/fail data.
+
+## Ending a Brite Beer Storage
+
+1. Navigate to Event Frames->Event Frames.
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the BBT row.
+3. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Brite Beer Storage row.
+4. Click stop ![Stop](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/stop30x26.png) on the row of the Brite Beer Storage you you want to end.
