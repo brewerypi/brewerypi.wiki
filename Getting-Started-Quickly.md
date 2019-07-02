@@ -140,7 +140,7 @@ For the sake of this tutorial, you really just need to understand that event fra
 1. Navigate to Event Frames->Event Frames.
 2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the FV row.
 3. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Fermentation row.
-4. Click the add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png) to start a new fermentation.
+4. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png) to start a new fermentation.
 5. Select the appropriate FV Element from the dropdown that the fermentation will take place in.
 6. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png) to start the fermentation.
 
@@ -161,7 +161,14 @@ No worries!
 1. Navigate to Event Frames->Event Frames.
 2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the FV row.
 3. Click configure ![Configure](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/configure30x26.png) on the Fermentation row.
-4. Under Event Frames Attribute Templates click the add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png).
+4. Under Event Frames Attribute Templates click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png).
 5. Fill in pH for the Name and select pH for the Unit.
 6. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png) to add then new event frame template attribute.
 7. [Enter Fermentation Data](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly#enter-fermentation-data) and you'll see a field for entering pH data.
+
+## Ending a Fermentation
+
+1. Navigate to Event Frames->Event Frames.
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the FV row.
+3. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Fermentation row.
+4. Click stop ![Stop](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/stop30x26.png) on the row of the Fermentation you you want to end.
