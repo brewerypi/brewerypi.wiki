@@ -9,15 +9,15 @@ It also assumes that you are starting with fresh copy of Brewery Pi that has not
 # Logging In
 
 1. Point your browser to your Brewery Pi IP address. See [Your connection is not private, This site is not secure, etc. browser warnings when trying to access Brewery Pi](https://github.com/DeschutesBrewery/brewerypi/wiki/Frequently-Asked-Questions#your-connection-is-not-private-this-site-is-not-secure-etc-browser-warnings-when-trying-to-access-brewery-pi) if presented with a terrifying warning message.
-2. Click log in ![Log In](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/login30x26.png).
+2. Click log in ![Log In](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/login30x26.png).
 3. Use the default username and password which are "pi" and "brewery", respectively.
-4. Click log in ![Log In](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/login30x26.png).
+4. Click log in ![Log In](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/login30x26.png).
 
 # Load the Getting Started Template
 
-1. Download (by right-clicking on and saving as) the [Getting Started Template](https://raw.githubusercontent.com/DeschutesBrewery/brewerypi/documentation/docs/templates/gettingStartedQuickly.sql) to your computer. The filename will be "gettingStartedQuickly.sql".
+1. Download (by right-clicking on and saving as) the [Getting Started Template](https://raw.githubusercontent.com/DeschutesBrewery/brewerypi/master/db/templates/gettingStartedQuickly.sql) to your computer. The filename will be "gettingStartedQuickly.sql".
 2. Navigate to Raspberry Pi->Restore Database.
-3. Choose the Getting Started Template (gettingStartedQuickly.sql) that you just downloaded and click import ![Import](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/import30x26.png).
+3. Choose the Getting Started Template (gettingStartedQuickly.sql) that you just downloaded and click import ![Import](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/import30x26.png).
 
 If all goes well, you should receive a message stating "Database successfully restored.". At this point you'll have the Getting Started Quickly brewery configuration loaded on your Brewery Pi system and can continue with this tutorial.
 
@@ -26,32 +26,32 @@ If all goes well, you should receive a message stating "Database successfully re
 ## Renaming your Enterprise
 
 1. Navigate to Configuration->Brewery Modeling.
-2. Click edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/edit30x26.png) on the My Company row.
+2. Click edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/edit30x26.png) on the My Company row.
 3. Change the Name and Abbreviation entries appropriately for your brewery. For example, "Deschutes Brewery" and "DB" respectively.
-4. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png).
+4. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png).
 
 ## Renaming your Site
 
-1. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on your enterprise you just renamed above.
-2. Click edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/edit30x26.png) on the My Site row.
+1. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on your enterprise you just renamed above.
+2. Click edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/edit30x26.png) on the My Site row.
 3. Change the Name and Abbreviation entries appropriately for your site. For example, at Deschutes Brewery, the main production site is called "Brew 2", so in this case, we'd use "Brew 2" and "B2" for the name and abbreviation, respectively.
-4. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png).
+4. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png).
 
 # Brand Management
 
 ## Add a New Brand
 
 1. Navigate to Configuration->Lookups.
-2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the Brands row.
-3. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/add30x26.png).
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Brands row.
+3. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png).
 4. Enter the Name of the brand, for example, Black Butte.
-5. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png).
+5. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png).
 
 ## Delete a Brand
 
 1. Navigate to Configuration->Lookups.
-2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the Brands row.
-3. Click delete ![Delete](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/delete30x26.png) on the brand row you want to delete.
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Brands row.
+3. Click delete ![Delete](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/delete30x26.png) on the brand row you want to delete.
 
 # Elements (FVs and BBTs)
 
@@ -63,15 +63,15 @@ tanks (BBTs) at your brewery.
 ## Lets take a look at the FVs and BBTs at your Brewery
 
 1. Navigate to Elements->Elements.
-2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the FV row. 
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the FV row. 
 
 You'll see the three (3) FVs for your brewery: FV01, FV02 and FV03.
 
 3. Now, using the breadcrumb navigation above the Elements header, click on your site.
 
-![Elements Breadcrumb](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/Getting-Started-Quickly/elementsBreadcrumbNavigation.png)
+![Elements Breadcrumb](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/gitHubWiki/gettingStartedQuickly/elementsBreadcrumbNavigation.png)
 
-4. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the BBT row. 
+4. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the BBT row. 
 
 You'll see the two (2) BBTs for your brewery: BBT01 and BBT02.
 
@@ -82,15 +82,15 @@ No worries!
 To edit a FV:
 
 1. Navigate to Elements->Elements.
-2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the FV row.
-3. Click edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/edit30x26.png) on the FV you want to rename.
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the FV row.
+3. Click edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/edit30x26.png) on the FV you want to rename.
 4. Change the Name so that it adheres to your brewery conventions.
 
 To edit a BBT:
 
 1. Navigate to Elements->Elements.
-2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the BBT row.
-3. Click edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/edit30x26.png) on the BBT you want to rename.
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the BBT row.
+3. Click edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/edit30x26.png) on the BBT you want to rename.
 4. Change the Name so that it adheres to your brewery conventions.
 
 ## Dude, we have so many more FVs and/or BBTs!?
@@ -100,18 +100,18 @@ No worries!
 To add a new FV:
 
 1. Navigate to Elements->Elements.
-2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the FV row.
-3. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/add30x26.png).
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the FV row.
+3. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png).
 4. Enter a Name for the FV and leave the Manage Tags checkbox checked.
-5. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png) to create the new FV.
+5. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png) to create the new FV.
 
 To add a new BBT:
 
 1. Navigate to Elements->Elements.
-2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the BBT row.
-3. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/add30x26.png).
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the BBT row.
+3. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png).
 4. Enter a Name for the BBT and leave the Manage Tags checkbox checked.
-5. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png) to create the new BBT.
+5. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png) to create the new BBT.
 
 ### Dude, we only have one FV and one BBT!?
 
@@ -120,14 +120,14 @@ No worries!
 To delete a FV:
 
 1. Navigate to Elements->Elements.
-2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the FV row.
-3. Click delete ![Delete](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/delete30x26.png) on the FV you want to delete.
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the FV row.
+3. Click delete ![Delete](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/delete30x26.png) on the FV you want to delete.
 
 To delete a BBT:
 
 1. Navigate to Elements->Elements.
-2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the BBT row.
-3. Click delete ![Delete](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/delete30x26.png) on the BBT you want to delete.
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the BBT row.
+3. Click delete ![Delete](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/delete30x26.png) on the BBT you want to delete.
 
 # Event Frames (Fermentations and Brite Beer Storage)
 
@@ -138,30 +138,30 @@ For the sake of this tutorial, you really just need to understand that event fra
 ## Starting a new Fermentation
 
 1. Navigate to Event Frames->Event Frames.
-2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the FV row.
-3. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the Fermentation row.
-4. Click the add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/add30x26.png) to start a new fermentation.
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the FV row.
+3. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Fermentation row.
+4. Click the add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png) to start a new fermentation.
 5. Select the appropriate FV Element from the dropdown that the fermentation will take place in.
-6. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png) to start the fermentation.
+6. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png) to start the fermentation.
 
 ## Enter Fermentation Data
 
 1. Navigate to Event Frames->Event Frames.
-2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the FV row.
-3. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the Fermentation row.
-4. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the row with the Fermentation you you want to enter data on.
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the FV row.
+3. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Fermentation row.
+4. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the row with the Fermentation you you want to enter data on.
 5. Enter a value, like 69 for example, for the Temperature.
 6. Enter a value, like 12.5, for the Plato.
-7. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png).
+7. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png).
 
 ## Dude, we collect pH on Fermentations!?
 
 No worries!
 
 1. Navigate to Event Frames->Event Frames.
-2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/select30x26.png) on the FV row.
-3. Click configure ![Configure](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/configure30x26.png) on the Fermentation row.
-4. Under Event Frames Attribute Templates click the add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/add30x26.png).
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the FV row.
+3. Click configure ![Configure](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/configure30x26.png) on the Fermentation row.
+4. Under Event Frames Attribute Templates click the add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png).
 5. Fill in pH for the Name and select pH for the Unit.
-6. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/documentation/docs/images/glyphs/save30x26.png) to add then new event frame template attribute.
+6. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png) to add then new event frame template attribute.
 7. [Enter Fermentation Data](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly#enter-fermentation-data) and you'll see a field for entering pH data.
