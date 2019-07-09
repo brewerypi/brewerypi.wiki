@@ -201,13 +201,14 @@ Let's add a Lookup for pass/fail.
 1. Navigate to Configuration->Lookups.
 2. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png) to add a new lookup.
 3. Enter "Pass/Fail" for the Name.
-4. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Pass/Fail row.
-5. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png) to add a new value for the Pass/Fail lookup.
-6. Enter "Pass" for the Name.
-7. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png).
-8. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png) to add a new value for the Pass/Fail lookup.
-9. Enter "Fail" for the Name.
-10. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png).
+4. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png).
+5. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Pass/Fail row.
+6. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png) to add a new value for the Pass/Fail lookup.
+7. Enter "Pass" for the Name.
+8. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png).
+9. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png) to add a new value for the Pass/Fail lookup.
+10. Enter "Fail" for the Name.
+11. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png).
 
 Now let's add a field to record sensory pass/fail data.
 
