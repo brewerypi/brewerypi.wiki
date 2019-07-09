@@ -207,7 +207,7 @@ That's true. By default only active fermentations are shown so that your list of
 
 No worries!
 
-Let's add a Lookup for pass/fail.
+Let's add a Lookup for pass/fail. See [What is a Lookup and why would I use it?](https://github.com/DeschutesBrewery/brewerypi/wiki/Frequently-Asked-Questions#what-is-a-lookup-and-why-would-i-use-it) for an explanation of lookups in Brewery Pi.
 
 1. Navigate to Configuration->Lookups.
 2. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png) to add a new lookup.
