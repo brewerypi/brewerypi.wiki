@@ -173,6 +173,17 @@ No worries!
 3. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Fermentation row.
 4. Click stop ![Stop](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/stop30x26.png) on the row of the Fermentation you you want to end.
 
+## Dude, that Fermentation I just ended is no longer visible!?
+
+That's true. By default only active fermentations are shown so that your list of fermentations is not overwhelming. But, no worries!
+
+1. Navigate to Event Frames->Event Frames.
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the FV row.
+3. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Fermentation row.
+4. Click "1 Mo", "2 Mo", "3 Mo", "6 Mo", "9 Mo", "1 Yr", or "All" to the right of the Event Frames header to show fermentations for the desired time range, as illustrated below.
+
+![Event Frames Desired Time Range](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/gitHubWiki/gettingStartedQuickly/eventFramesDesiredTimeRange.png)
+
 ## Starting a new Brite Beer Storage
 
 1. Navigate to Event Frames->Event Frames.
@@ -226,3 +237,14 @@ Now let's add a field to record sensory pass/fail data.
 2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the BBT row.
 3. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Brite Beer Storage row.
 4. Click stop ![Stop](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/stop30x26.png) on the row of the Brite Beer Storage you you want to end.
+
+## Dude, that Brite Beer Storage I just ended is no longer visible!?
+
+That's true. By default only active brite beer storages are shown so that your list of brite beer storages is not overwhelming. But, no worries!
+
+1. Navigate to Event Frames->Event Frames.
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the BBT row.
+3. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Brite Beer Storage row.
+4. Click "1 Mo", "2 Mo", "3 Mo", "6 Mo", "9 Mo", "1 Yr", or "All" to the right of the Event Frames header to show brite beer storages for the desired time range, as illustrated below.
+
+![Event Frames Desired Time Range](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/gitHubWiki/gettingStartedQuickly/eventFramesDesiredTimeRange.png)
