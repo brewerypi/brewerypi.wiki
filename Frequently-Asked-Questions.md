@@ -34,6 +34,23 @@ You'll need to be able to install Brewery Pi on your Micro SD card. You, or some
 
 </details>
 
+# What is a Lookup and why would I use it?
+
+<details><summary>Answer</summary>
+
+Much of the data we collect is continuous. For example, consider the Plato and pH for a fermentation. As the fermentation progresses, example readings for Plato and pH could be:
+
+| Timestamp          | Plato | pH |
+| -------------------|-------|----|
+| 2019-07-04 00:08:00|12.5   |5.2 |
+| 2019-07-05 00:08:00|9.9    |4.9 |
+| 2019-07-06 00:08:00|6.2    |4.5 |
+| 2019-07-07 00:08:00|3.2    |4.3 |
+
+However, often, we'll want to collect nominal data, for example, the brand of a fermentation or whether or not a BBT has passed sensory evaluation, as in true or false. In Brewery Pi, we call this a "Lookup". Whenever you want to record nominal data in Brewery Pi, like Brand, Status, Pass/Fail, etc., you'll use a Lookup. 
+
+</details>
+
 # Your connection is not private, This site is not secure, etc. browser warnings when trying to access Brewery Pi
 
 <details><summary>More info</summary>
