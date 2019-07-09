@@ -215,7 +215,7 @@ Now let's add a field to record sensory pass/fail data.
 1. Navigate to Event Frames->Event Frames.
 2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the BBT row.
 3. Click configure ![Configure](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/configure30x26.png) on the Brite Beer Storage row.
-4. Under Event Frames Attribute Templates click add lookup ![Add Lookup](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/addLookup30x26.png).
+4. Under Event Frames Attribute Templates click add lookup ![Add Lookup](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/addLookup68x26.png).
 5. Fill in Sensory for the Name and select Pass/Fail for the Lookup.
 6. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png).
 7. [Enter Brite Beer Storage Data](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly#enter-brite-beer-storage-data) and you'll see a field for entering sensory pass/fail data.
