@@ -1,3 +1,14 @@
+# How do I open a terminal window on my Brewery Pi system?
+
+<details><summary>Answer</summary>
+
+You'll need a SSH client on your computer for this. For Windows computers we recommend [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html). Once you have PuTTY installed, follow these steps:
+
+1. Start PuTTY.
+2. ![r](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/gitHubWiki/frequentlyAskedQuestions/puttyConfiguration.png)
+
+</details>
+
 # What do I need to run Brewery Pi?
 
 <details><summary>Answer</summary>
