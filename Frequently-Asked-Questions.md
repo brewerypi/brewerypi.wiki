@@ -5,7 +5,23 @@
 You'll need a SSH client on your computer for this. For Windows computers we recommend [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html). Once you have PuTTY installed, follow these steps:
 
 1. Start PuTTY.
-2. ![r](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/gitHubWiki/frequentlyAskedQuestions/puttyConfiguration.png)
+2. Enter the IP address of your Brewery Pi system and click Open.
+
+![PuTTY](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/gitHubWiki/frequentlyAskedQuestions/puttyConfiguration.png)
+
+3. Enter "pi", which is all lowercase, at the login prompt.
+
+![PuTTY Login](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/gitHubWiki/frequentlyAskedQuestions/puttyLogin.png)
+
+4. Enter the password for the pi user. The default password for the pi user is "brewery" which is all lowercase. The password will not be shown as you type it. 
+
+![PuTTY Password](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/gitHubWiki/frequentlyAskedQuestions/puttyPassword.png)
+
+5. If all goes well, your screen will look something like this:
+
+![PuTTY Successful Login](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/gitHubWiki/frequentlyAskedQuestions/puttySuccessfulLogin.png)
+
+6. At this point, you have a terminal window on your Brewery Pi system that you can execute commands on.
 
 </details>
 
