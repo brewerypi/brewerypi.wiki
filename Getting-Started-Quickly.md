@@ -75,9 +75,7 @@ You'll see the three (3) FVs for your brewery: FV01, FV02 and FV03.
 
 You'll see the two (2) BBTs for your brewery: BBT01 and BBT02.
 
-## Dude, that's not what we call our FVs and/or BBTs!?
-
-No worries!
+## That's not what we call our FVs and/or BBTs. How do I rename them?
 
 To edit a FV:
 
@@ -93,9 +91,7 @@ To edit a BBT:
 3. Click edit ![Edit](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/edit30x26.png) on the BBT you want to rename.
 4. Change the Name so that it adheres to your brewery conventions.
 
-## Dude, we have so many more FVs and/or BBTs!?
-
-No worries!
+## We have so many more FVs and/or BBTs. How do I add more?
 
 To add a new FV:
 
@@ -113,9 +109,7 @@ To add a new BBT:
 4. Enter a Name for the BBT and leave the Manage Tags checkbox checked.
 5. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png) to create the new BBT.
 
-### Dude, we only have one FV and one BBT!?
-
-No worries!
+### We only have one FV and one BBT. How do I delete them?
 
 To delete a FV:
 
@@ -154,9 +148,7 @@ For the sake of this tutorial, you really just need to understand that event fra
 6. Enter a value, like 12.5, for the Plato.
 7. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png).
 
-## Dude, we collect pH on Fermentations!?
-
-No worries!
+## We collect pH on Fermentations. How do I add this?
 
 1. Navigate to Event Frames->Event Frames.
 2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the FV row.
@@ -173,9 +165,9 @@ No worries!
 3. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Fermentation row.
 4. Click stop ![Stop](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/stop30x26.png) on the row of the Fermentation you you want to end.
 
-## Dude, that Fermentation I just ended is no longer visible!?
+## That Fermentation I just ended is no longer visible. How do I find it?
 
-That's true. By default only active fermentations are shown so that your list of fermentations is not overwhelming. But, no worries!
+By default only active fermentations are shown so that your list of fermentations is not overwhelming.
 
 1. Navigate to Event Frames->Event Frames.
 2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the FV row.
@@ -203,11 +195,9 @@ That's true. By default only active fermentations are shown so that your list of
 6. Enter a value, like 32 for example, for the Temperature.
 7. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png).
 
-## Dude, we collect sensory pass/fail on BBTs!?
+## We collect sensory pass/fail on BBTs. How do I add this?
 
-No worries!
-
-Let's add a Lookup for pass/fail. See [What is a Lookup and why would I use it?](https://github.com/DeschutesBrewery/brewerypi/wiki/Frequently-Asked-Questions#what-is-a-lookup-and-why-would-i-use-it) for an explanation of lookups in Brewery Pi.
+Since we are looking to collect nominal data (Pass, Fail) vs. continuous data (6.9, 32, 0) we'll need to add a Lookup to record pass/fail on BBTs for sensory. See [What is a Lookup and why would I use it?](https://github.com/DeschutesBrewery/brewerypi/wiki/Frequently-Asked-Questions#what-is-a-lookup-and-why-would-i-use-it) for an explanation of lookups in Brewery Pi.
 
 1. Navigate to Configuration->Lookups.
 2. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png) to add a new lookup.
@@ -238,9 +228,9 @@ Now let's add a field to record sensory pass/fail data.
 3. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Brite Beer Storage row.
 4. Click stop ![Stop](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/stop30x26.png) on the row of the Brite Beer Storage you you want to end.
 
-## Dude, that Brite Beer Storage I just ended is no longer visible!?
+## That Brite Beer Storage I just ended is no longer visible. How do I find it?
 
-That's true. By default only active brite beer storages are shown so that your list of brite beer storages is not overwhelming. But, no worries!
+By default only active brite beer storages are shown so that your list of brite beer storages is not overwhelming.
 
 1. Navigate to Event Frames->Event Frames.
 2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the BBT row.
@@ -248,3 +238,49 @@ That's true. By default only active brite beer storages are shown so that your l
 4. Click "1 Mo", "2 Mo", "3 Mo", "6 Mo", "9 Mo", "1 Yr", or "All" to the right of the Event Frames header to show brite beer storages for the desired time range, as illustrated below.
 
 ![Event Frames Desired Time Range](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/gitHubWiki/gettingStartedQuickly/eventFramesDesiredTimeRange.png)
+
+# How do I view all the data I've been collecting?
+
+Now that you're able to track fermentations and brite beer storage, let's look at some of the builtin in ways of visualizing data in Brewery Pi using [Grafana](https://grafana.com/).
+
+## Digital White Board of Active Fermentations and Brite Beer Storage
+
+1. Navigate to Event Frames->Event Frames.
+2. Click graph ![Graph](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/graph30x26.png) below the Event Frames Element Templates header.
+3. The default username and password is "pi" and "brewery", respectively.
+
+This dashboard shows all of your active Fermentations and Brite Beer Storage.
+
+### I only want to see my Fermentations or Brite Beer Storage.
+
+1. Click the drop down next to Event Frame Templates.
+2. Select Fermentation or Brite Beer Storage to filter out the other.
+
+### I only want to see some attributes not all of them.
+
+1. Click the drop down next to Event Frame Attribute Templates.
+2. Select the attributes you want to filter out the ones you don't want to see.
+
+## Graphing a Fermentation
+
+1. Navigate to Event Frames->Event Frames.
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the FV row.
+3. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Fermentation row.
+4. Click graph ![Graph](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/graph30x26.png) on the row of the Fermentation you want to graph.
+
+### I only want to graph some attributes not all of them.
+
+1. Click the drop down next to Attributes.
+2. Select the attributes you want to filter out the ones you don't want to see.
+
+## Graphing a Brite Beer Storage
+
+1. Navigate to Event Frames->Event Frames.
+2. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the BBT row.
+3. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the Brite Beer Storage row.
+4. Click graph ![Graph](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/graph30x26.png) on the row of the Brite Beer Storage you want to graph.
+
+### I only want to graph some attributes not all of them.
+
+1. Click the drop down next to Attributes.
+2. Select the attributes you want to filter out the ones you don't want to see.
