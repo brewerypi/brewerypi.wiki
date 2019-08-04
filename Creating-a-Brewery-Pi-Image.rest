@@ -61,14 +61,12 @@ Next update the software on your Raspberry Pi::
     $ sudo apt-get update
     $ sudo apt-get -y upgrade
 
-Install MySQL (MariaDB)
------------------------
-::
+Install MariaDB
+---------------
+apt-get -y install mariadb-server
 
-    $ sudo apt-get -y install mysql-server
-
-Configure MySQL (MariaDB)
--------------------------
+Configure MariaDB
+-----------------
 ::
 
     $ sudo mysql
