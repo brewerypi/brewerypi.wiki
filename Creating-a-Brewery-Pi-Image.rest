@@ -65,7 +65,7 @@ Install MariaDB
 ---------------
 ::
 
-    $ apt-get -y install mariadb-server
+    $ sudo apt-get -y install mariadb-server
 
 Configure MariaDB
 -----------------
