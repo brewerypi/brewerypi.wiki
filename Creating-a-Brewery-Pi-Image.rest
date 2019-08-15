@@ -63,7 +63,9 @@ Next update the software on your Raspberry Pi::
 
 Install MariaDB
 ---------------
-apt-get -y install mariadb-server
+::
+
+    $ apt-get -y install mariadb-server
 
 Configure MariaDB
 -----------------
