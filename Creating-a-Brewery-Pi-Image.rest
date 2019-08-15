@@ -71,7 +71,7 @@ Configure MariaDB
 -----------------
 ::
 
-    $ sudo mysql
+    $ sudo mariadb
     > CREATE DATABASE BreweryPi;
     > CREATE USER 'pi'@'%' IDENTIFIED BY 'brewery';
     > GRANT ALL ON BreweryPi.* TO 'pi'@'%';
@@ -98,7 +98,7 @@ Add the following to the end of the file, save and exit::
 Logout and then log back in.
 ::
 
-    $ sudo apt-get -y install git
+    $ sudo apt-get -y install git python3-dev default-libmysqlclient-dev
     $ git clone https://github.com/DeschutesBrewery/brewerypi
     $ cd brewerypi
     $ git checkout vX.Y.Z
