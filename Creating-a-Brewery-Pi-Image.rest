@@ -98,11 +98,11 @@ Add the following to the end of the file, save and exit::
 Logout and then log back in.
 ::
 
-    $ sudo apt-get -y install git python3-dev default-libmysqlclient-dev
+    $ sudo apt-get -y install git
     $ git clone https://github.com/DeschutesBrewery/brewerypi
     $ cd brewerypi
     $ git checkout vX.Y.Z
-    $ sudo apt-get -y install python3-venv
+    $ sudo apt-get -y install python3-venv python3-dev default-libmysqlclient-dev
     $ python3 -m venv venv
     $ source venv/bin/activate
     (venv) $ pip install --upgrade pip setuptools
