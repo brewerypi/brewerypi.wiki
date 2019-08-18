@@ -284,10 +284,6 @@ Paste the following into the file::
 
     apiVersion: 1
 
-    deleteDatasources:
-      - name: 'BreweryPi'
-        orgId: 1
-
     datasources:
       - name: 'BreweryPi'
         type: mysql
