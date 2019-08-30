@@ -24,7 +24,7 @@ Let’s create an Element for entering Plato and temperature data for all FVs fr
 20. Next associate each Element Attribute with the appropriate Tag. For example, Element Attribute Template “FV01_Plato” should be associated with Tag “MC_MS_C_FV01_Plato”, “FV01_Temperature” should be associated with Tag “MC_MS_C_FV01_Temperature” and so on and so forth for FV02 and FV03. Note that “MC” will be the target Enterprise Abbreviation, “MS” will be the target Site Abbreviation and “C” will be the target Area Abbreviation of the appropriate tag for your Brewery Pi system.
 21. Click save ![Save](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/save30x26.png) save the Element Attribute Tag associations for “FV Gravity Checks”.
 22. Navigate to Elements->Elements.
-23. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the “FV Gravity Checks” Element Template row.
+23. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the “Gravity Board” Element Template row.
 24. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the “FV Gravity Checks” Element row.
 
 At this point you have a user interface to enter Plato and temperature data for all your FVs on one screen.
