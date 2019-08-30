@@ -1,6 +1,6 @@
 Great question! Let’s talk a little bit more about Tags and Elements in Brewery Pi. Any data your want to record in Brewery Pi is captured using what’s called a Tag. A Tag can capture nominal (i.e. Brand Name, Pass/Fail, Yes/No, etc.) or continuous (i.e. Temperature, Plato, pH, etc.) data. An Element is simply a grouping of Tags. This can be a physical grouping like a fermenting vessel (FV) that has a brand, temperature, gravity, pH, etc. However, an Element can also be something more abstract, like a gravity board for all your FVs, that groups Plato and temperature Tags for all of your FVs.
 
-Let’s create an element for entering Plato and temperature data for all FVs from the Getting Started Quickly tutorial that has FV01, FV02 and FV03.
+Let’s create an element for entering Plato and temperature data for all FVs from the [Getting Started Quickly](https://github.com/DeschutesBrewery/brewerypi/wiki/Getting-Started-Quickly) tutorial that has FV01, FV02 and FV03.
 
 1. Navigate to Elements->Elements.
 2. Click add ![Add](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/add30x26.png).
