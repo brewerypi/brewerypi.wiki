@@ -27,4 +27,4 @@ Let’s create an Element for entering Plato and temperature data for all FVs fr
 23. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the “Gravity Board” Element Template row.
 24. Click select ![Select](https://github.com/DeschutesBrewery/brewerypi/blob/master/docs/images/glyphs/select30x26.png) on the “FV Gravity Checks” Element row.
 
-At this point you have a user interface to enter Plato and temperature data for all your FVs on one screen.
+At this point you have a user interface to enter and visualize Plato and temperature data for all your FVs on one screen.
