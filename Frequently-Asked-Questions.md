@@ -29,23 +29,23 @@ You'll need a SSH client on your computer for this. For Windows computers we rec
 
 <details><summary>Answer</summary>
 
-While you can run Brewery Pi on your existing computer (desktop or laptop), we recommend investing in a Raspberry Pi to run Brewery Pi on. Estimated cost is approximately $60. You can find everything you need on Amazon and will even find packaged deals for a little more many compared to if you were to buy each part separately. Here's what you'll need:
+While you can run Brewery Pi on your existing computer (desktop or laptop), we recommend investing in a Raspberry Pi to run Brewery Pi on. Estimated cost is approximately $60. You can find everything you need on Amazon and will even find packaged deals for a little more money compared to if you were to buy each part separately. Here's what you'll need:
 
-## Raspberry Pi 3 Model B or B+ ≈ $35
+## Raspberry Pi ≈ $35
 
-This is the computer that Brewery Pi will run on.
+This is the computer that Brewery Pi will run on. Raspberry Pi 4 is the most recent version, however a Raspberry Pi 3 Model B or B+ will also work.
 
 ## Raspberry Pi Power Supply ≈ $10
 
-This supplies power, from an outlet, to the Raspberry Pi.
+This supplies power, from an outlet, to the Raspberry Pi. Make sure you get the right one for your Raspberry Pi version/model.
 
 ## Micro SD Card ≈ $6
 
 This is the hard disk for the Raspbery Pi. This will store the Brewery Pi application and data. Recommended minimum size of 8 GB.
 
-## Raspberry Pi 3 Model B or B+ Case ≈ $8
+## Raspberry Pi Case ≈ $8
 
-We all know that a brewery can be a wet and dusty environment. While a case is not necessarily required, we'd recommend one to protect your Raspberry Pi.
+We all know that a brewery can be a wet and dusty environment. While a case is not necessarily required, we'd recommend one to protect your Raspberry Pi. Make sure you get the right one for your Raspberry Pi version/model.
 
 ## Micro SD Card Reader (_Optional_)  ≈ $8
 
@@ -53,10 +53,10 @@ You'll need to be able to install Brewery Pi on your Micro SD card. You, or some
 
 ## Checklist
 
-- [ ] Raspberry Pi 3 Model B or B+ ≈ $35
+- [ ] Raspberry Pi ≈ $35
 - [ ] Raspberry Pi Power Supply ≈ $10
 - [ ] Micro SD Card ≈ $6
-- [ ] Raspberry Pi 3 Model B or B+ Case ≈ $8
+- [ ] Raspberry Pi Case ≈ $8
 - [ ] Micro SD Card Reader (_Optional_)  ≈ $8
 
 </details>
