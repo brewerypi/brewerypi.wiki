@@ -229,6 +229,15 @@ Paste the following in the file::
 Save and exit.
 ::
 
+    $ sudo nano /etc/nginx/nginx.conf
+
+Paste the following in the file at the end of the "Basic Settings" section::
+
+    client_max_body_size 0M;
+
+Save and exit.
+::
+
     $ sudo service nginx reload
 
 Point a web browser at http\://<Your Raspberry Pi IP Address> and verify that you can access the app.
