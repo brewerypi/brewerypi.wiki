@@ -1,6 +1,6 @@
 This tutorial assumes that:
 
-1. You have your Brewery Pi connected to your network. See [What do I need to run Brewery Pi?](https://github.com/DeschutesBrewery/brewerypi/wiki/Frequently-Asked-Questions#what-do-i-need-to-run-brewery-pi) for a list of hardware.
+1. You have your Brewery Pi connected to your network. See [What do I need to run Brewery Pi?](https://github.com/DeschutesBrewery/brewerypi/wiki/Frequently-Asked-Questions#what-do-i-need-to-run-brewery-pi) for a list of hardware. You can find Brewery Pi images for major and minor (X.0.0 and X.Y.0) releases [here](https://github.com/DeschutesBrewery/brewerypi/releases). The image file will be called brewerypi-vX.Y.0.zip where 'X' and 'Y' are the major and minor version numbers, respectively. Download, unzip and write this file to your Raspberry Pi Micro SD card.
 2. You know the IP address of your Brewery Pi.
 3. You can access your Brewery Pi by pointing a web browser at it's IP address.
 
