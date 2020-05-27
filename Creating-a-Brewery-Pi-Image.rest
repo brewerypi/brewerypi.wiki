@@ -1,4 +1,6 @@
-These instructions will create an image for Brewery Pi that can be downloaded by users to install on their Raspberry Pi.
+.. _images for major and minor releases here: https://github.com/DeschutesBrewery/brewerypi/releases
+
+Note: These instructions are for creating an image for Brewery Pi. Unless you are creating images for users to download and use, you're probably going to want to grab one of the `images for major and minor releases here`_.
 
 Download the Latest Raspbian *Lite* Image
 -----------------------------------------
