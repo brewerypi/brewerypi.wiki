@@ -2,21 +2,21 @@
 
 Note: These instructions are for creating an image for Brewery Pi. Unless you are creating images for users to download and use, you're probably going to want to grab one of the `images for major and minor releases here`_.
 
-Download the Latest Raspbian *Lite* Image
+Download the Latest Raspberry Pi OS (32-bit) *Lite* Image
 -----------------------------------------
 
-.. _latest Raspbian Lite image here: https://www.raspberrypi.org/downloads/raspbian/
+.. _latest Raspberry Pi OS (32-bit) Lite image here: https://www.raspberrypi.org/downloads/raspberry-pi-os/
 
-You can find the `latest Raspbian Lite image here`_.
+You can find the `latest Raspberry Pi OS (32-bit) Lite image here`_.
 
 Once downloaded, extract the image to somewhere on a computers' (not yourRaspberry Pi) hard drive.
 
-Write the Raspbian *Lite* Image to your Memory Card
+Write the Raspberry Pi OS (32-bit) *Lite* Image to your Memory Card
 ---------------------------------------------------
 
 .. _installing operating system images here: https://www.raspberrypi.org/documentation/installation/installing-images/README.md
 
-I'm doing this on Windows 10 and use Win32 Disk Imager. You can find more details on the Raspberry Pi website regarding `installing operating system images
+I'm doing this on Windows 10 and using the Raspberry Pi Imager for Windows. You can find more details on the Raspberry Pi website regarding `installing operating system images
 here`_. Once the image is written to the memory card, place an empty file named "ssh" in the root of memory card. This will allow us to install and configure
 the Raspberry Pi without having to hookup a keyboard, mouse or monitor (headless configuration). Once this is done, "eject" the memory card so you can safely
 remove it. You can now install the memory card into your Raspberry Pi.
@@ -77,9 +77,6 @@ Configure MariaDB
     > CREATE DATABASE BreweryPi;
     > CREATE USER 'pi'@'%' IDENTIFIED BY 'brewery';
     > GRANT ALL ON BreweryPi.* TO 'pi'@'%';
-    > CREATE USER 'piReader'@'%' IDENTIFIED BY 'brewery';
-    > GRANT SELECT ON BreweryPi.* TO 'piReader';
-    > GRANT EXECUTE ON BreweryPi.* TO 'piReader';
     > quit
     $ sudo nano /etc/mysql/mariadb.conf.d/50-server.cnf
 
@@ -104,7 +101,7 @@ Logout and then log back in.
     $ git clone https://github.com/DeschutesBrewery/brewerypi
     $ cd brewerypi
     $ git checkout vX.Y.Z
-    $ sudo apt-get -y install python3-venv python3-dev default-libmysqlclient-dev
+    $ sudo apt-get -y install libatlas-base-dev default-libmysqlclient-dev python3-venv python3-dev
     $ python3 -m venv venv
     $ source venv/bin/activate
     (venv) $ pip install --upgrade pip setuptools
@@ -222,10 +219,6 @@ Paste the following in the file::
             alias /home/pi/brewerypi/app/static;
             expires 30d;
         }
-
-        location /grafana/ {
-            proxy_pass http://localhost:3000/;
-        }
     }
 
 Save and exit.
@@ -243,83 +236,6 @@ Save and exit.
     $ sudo service nginx reload
 
 Point a web browser at http\://<Your Raspberry Pi IP Address> and verify that you can access the app.
-
-Grafana
--------
-::
-
-    $ cd
-    $ sudo apt-get -y install adduser libfontconfig
-    $ wget https://dl.grafana.com/oss/release/grafana_X.Y.Z_armhf.deb
-    $ sudo dpkg -i grafana_X.Y.Z_armhf.deb
-    $ rm grafana_X.Y.Z_armhf.deb
-    $ sudo nano /etc/grafana/grafana.ini
-
-Add the following line::
-
-    root_url = %(protocol)s://%(domain)s:/grafana
-
-Save and exit.
-
-::
-
-    $ sudo nano /etc/grafana/provisioning/dashboards/brewerypi.yaml
-
-Paste the following into the file::
-
-    apiVersion: 1
-
-    providers:
-    - name: 'BreweryPi'
-      orgId: 1
-      folder: 'Brewery Pi'
-      type: file
-      options:
-        path: /home/pi/brewerypi/grafana/dashboards
-
-Save and exit.
-
-::
-
-    $ sudo nano /etc/grafana/provisioning/datasources/brewerypi.yaml
-
-Paste the following into the file::
-
-    apiVersion: 1
-
-    datasources:
-      - name: 'BreweryPi'
-        type: mysql
-        url: localhost:3306
-        database: BreweryPi
-        user: piReader
-        password: brewery
-        isDefault: true
-        editable: true
-
-Save and exit.
-
-Change the group and permissions for the provisioning files.
-
-::
-
-    $ cd /etc/grafana/provisioning/dashboards
-    $ sudo chgrp grafana brewerypi.yaml
-    $ sudo chmod 640 brewerypi.yaml
-    $ cd /etc/grafana/provisioning/datasources
-    $ sudo chgrp grafana brewerypi.yaml
-    $ sudo chmod 640 brewerypi.yaml
-
-Run the following commands to start Grafana at boot::
-
-    $ sudo /bin/systemctl daemon-reload
-    $ sudo /bin/systemctl enable grafana-server
-
-Reboot and point a web browser at http\://<Your Raspberry Pi IP Address>/grafana
-
-Login with "admin" for both the user and password.
-
-Go to Server Admin->Users and change the default "admin" username to "pi" and password to "brewery".
 
 Expand Filesystem on 1st Boot
 -----------------------------
