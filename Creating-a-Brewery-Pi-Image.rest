@@ -125,8 +125,6 @@ Add the following to the file::
     MYSQL_HOST=localhost
     MYSQL_DATABASE=BreweryPi
     SECRET_KEY=ac9fe4f3153b4288b79718b2ea0b5a97
-    SQLALCHEMY_DATABASE_URI=mysql://${MYSQL_USERNAME}:${MYSQL_PASSWORD}@${MYSQL_HOST}/${MYSQL_DATABASE}
-    SQLALCHEMY_SERVER_URI=mysql://${MYSQL_USERNAME}:${MYSQL_PASSWORD}@${MYSQL_HOST}
 
 Save and exit.
 ::
@@ -137,6 +135,10 @@ Save and exit.
 Point a web browser at http\://<Your Raspberry Pi IP Address>:5000 and verify that you can access the app.
 
 CTRL+C to quit
+
+Install gunicorn::
+
+    (venv) $ pip install gunicorn
 
 Test gunicorn::
 
