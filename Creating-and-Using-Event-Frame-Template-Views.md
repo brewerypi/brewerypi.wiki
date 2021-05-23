@@ -26,5 +26,12 @@ After you save the view you're presented with a screen to configure it. Here you
 
 When you are finished configuring the view, click save.
 
-For our two examples, the "Gravities" view is just going to display the "Element Name" and none of the buttons. The only Event Frame Attribute Templates that will be displayed are "Temperature" and "Plato" in this order. The "Status" view is going to display the "Event Frame Name" and all of the buttons. The only Event Frame Attribute Templates that will be displayed are "Brand" and "State" in this order.
+For our two examples, the "Gravities" view is just going to display the "Element Name" and none of the buttons. The only Event Frame Attribute Templates that will be displayed are "Temperature" and "Plato" in this order. 
+
+The "Status" view is going to display the "Event Frame Name" and all of the buttons. The only Event Frame Attribute Templates that will be displayed are "Brand" and "State" in this order.
+
+# Using an Event Frame Template View
+
+The views you create for Event Frame Templates will now be accessible for data entry and reporting as shown below:
+
 
